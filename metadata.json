@@ -1,0 +1,6 @@
+{
+  "name": "Atelier Corigliano",
+  "description": "Sistema premium de gestión de pedidos, cocina, reparto y analíticas para la rotisería de alta gama Atelier Corigliano.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

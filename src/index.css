@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", "Arial", sans-serif;
+  --font-header: "Outfit", "Helvetica Neue", sans-serif;
+  --font-body: "Plus Jakarta Sans", "Arial", sans-serif;
+  
+  --bg: #141312;
+  --bg-low: #0c0b0a;
+  --surface: #1e1c1a;
+  --surface-mid: #262320;
+  --surface-high: #312d29;
+  --surface-highest: #3e3934;
+
+  --primary: #d32f2f;
+  --primary-dim: #b71c1c;
+  --primary-glow: rgba(211, 47, 47, 0.25);
+  
+  --secondary: #2e7d32;
+  --secondary-glow: rgba(46, 125, 50, 0.2);
+
+  --accent-cream: #faf6f0;
+  --on-surface: #fcfbfa;
+  --text-muted: #a39b94;
+  --outline-subtle: rgba(250, 246, 240, 0.06);
+  --glass-border: rgba(250, 246, 240, 0.08);
+}
+
+/* Custom scrollbar and general polish */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #141312;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #262320;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #312d29;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--bg);
+  color: var(--on-surface);
+}
+
+h1, h2, h3, h4, .font-header {
+  font-family: var(--font-header) !important;
+}
